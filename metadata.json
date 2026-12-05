@@ -1,0 +1,6 @@
+{
+  "name": "VidyaBridge — Smart School Management & Intervention Assistant",
+  "description": "Smart school management and intervention portal featuring public overview dashboard, Gmail + 2-Step Verification role login, Parent AI assistant with Kannada and Hindi translation, teacher contact directory, student menu portal, and teacher data entry with per-student isolated storage and teacher substitutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
