@@ -639,6 +639,21 @@ export default function App() {
         )}
       </main>
 
+      <footer className="border-t border-white/10 bg-[#0d0c21]/70">
+        <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-4 px-6 py-5 text-xs text-slate-400">
+          <span>
+            VidyaBridge Public Academy · Smart School Management & Intervention Assistant
+          </span>
+          <a
+            href="/api/project-export.zip"
+            download="vidyabridge-project.zip"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3 py-1.5 font-semibold text-violet-300 transition-colors hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white"
+          >
+            Download Project ZIP (for PPT)
+          </a>
+        </div>
+      </footer>
+
       <button
         type="button"
         onClick={() => setStage('role-select')}

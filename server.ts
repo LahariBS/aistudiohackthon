@@ -952,6 +952,16 @@ app.post('/api/ai/assist-stream', requireAuth, async (req: AuthedRequest, res: R
   }
 });
 
+// ---------- Project Archive Export (for PPT generation / download) ----------
+app.get('/api/project-export.zip', (_req: Request, res: Response) => {
+  const zipPath = path.resolve(process.cwd(), 'exports', 'vidyabridge-project.zip');
+  if (!fs.existsSync(zipPath)) {
+    res.status(404).json({ error: 'Project archive is not generated yet.' });
+    return;
+  }
+  res.download(zipPath, 'vidyabridge-project.zip');
+});
+
 // ---------- Vite Middleware / Static Serving ----------
 async function startServer() {
   const httpServer = http.createServer(app);
