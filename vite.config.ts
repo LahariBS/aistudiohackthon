@@ -26,8 +26,8 @@ export default defineConfig(() => {
           short_name: 'VidyaBridge',
           description:
             'Smart school management and intervention portal with Parent AI Kannada & Hindi assistant.',
-          theme_color: '#0f766e',
-          background_color: '#f8fafc',
+          theme_color: '#0b0a1a',
+          background_color: '#0b0a1a',
           display: 'standalone',
           start_url: '/',
           scope: '/',

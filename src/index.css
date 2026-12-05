@@ -5,12 +5,13 @@
     --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
     --font-sans: 'DM Sans', 'Noto Sans Kannada', 'Noto Sans Devanagari', system-ui, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    color-scheme: dark;
   }
 
   body {
     font-family: var(--font-sans);
-    background-color: #f8fafc;
-    color: #0f172a;
+    background-color: #0b0a1a;
+    color: #f1f5f9;
   }
 
   h1, h2, h3, h4, .font-display {
@@ -24,6 +25,49 @@
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatRobot {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes floatShadow {
+  0%, 100% {
+    transform: scaleX(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scaleX(0.84);
+    opacity: 0.24;
+  }
+}
+
+@keyframes twinkleSparkle {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(0.75);
+    opacity: 0.4;
+  }
+}
+
+.animate-float-robot {
+  animation: floatRobot 4.2s ease-in-out infinite;
+}
+
+.animate-float-shadow {
+  animation: floatShadow 4.2s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkleSparkle 3.2s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

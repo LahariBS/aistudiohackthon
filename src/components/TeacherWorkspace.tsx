@@ -137,19 +137,19 @@ export function StudentsVaultManager({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4">
+      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
         <div>
-          <h2 className="text-xl font-bold text-slate-900">
+          <h2 className="text-xl font-bold text-white">
             Student List & Separate Per-Student Storage Vaults
           </h2>
-          <p className="text-sm text-slate-600">
+          <p className="text-sm text-[#a3a8c3]">
             Add students and manage each student’s dedicated storage file for remarks, attendance, and scores.
           </p>
         </div>
         <button
           type="button"
           onClick={() => setShowAddForm((v) => !v)}
-          className="whitespace-nowrap inline-flex items-center gap-2 rounded-lg bg-teal-700 px-4 py-2 text-xs font-semibold text-white hover:bg-teal-800"
+          className="whitespace-nowrap inline-flex items-center gap-2 rounded-lg bg-[#7c5cff] px-4 py-2 text-xs font-semibold text-white shadow-[0_0_20px_rgba(124,92,255,0.35)] hover:bg-[#6c49f5]"
         >
           <UserPlus className="h-4 w-4" />
           {showAddForm ? 'Close Form' : 'Add Student'}
@@ -157,7 +157,7 @@ export function StudentsVaultManager({
       </div>
 
       {statusMsg && (
-        <div className="rounded-lg border border-teal-200 bg-teal-50 px-4 py-2.5 text-xs font-medium text-teal-900">
+        <div className="rounded-lg border border-violet-400/30 bg-violet-500/15 px-4 py-2.5 text-xs font-medium text-violet-200">
           {statusMsg}
         </div>
       )}
@@ -165,77 +165,77 @@ export function StudentsVaultManager({
       {showAddForm && (
         <form
           onSubmit={handleAddStudent}
-          className="rounded-xl border border-slate-200 bg-white p-6 space-y-4"
+          className="rounded-xl border border-white/10 bg-[#14132b]/90 p-6 space-y-4"
         >
-          <h3 className="text-base font-bold text-slate-900">
+          <h3 className="text-base font-bold text-white">
             Enroll New Student & Initialize Separate Storage
           </h3>
           <div className="grid gap-4 sm:grid-cols-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Student Name *</label>
+              <label className="block text-xs font-semibold text-slate-200">Student Name *</label>
               <input
                 type="text"
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="e.g. Karthik Shetty"
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Roll Number *</label>
+              <label className="block text-xs font-semibold text-slate-200">Roll Number *</label>
               <input
                 type="text"
                 required
                 value={rollNumber}
                 onChange={(e) => setRollNumber(e.target.value)}
                 placeholder="e.g. 8A-05"
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Class / Section</label>
+              <label className="block text-xs font-semibold text-slate-200">Class / Section</label>
               <input
                 type="text"
                 value={className}
                 onChange={(e) => setClassName(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Parent Name</label>
+              <label className="block text-xs font-semibold text-slate-200">Parent Name</label>
               <input
                 type="text"
                 value={parentName}
                 onChange={(e) => setParentName(e.target.value)}
                 placeholder="e.g. Mahesh Shetty"
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Parent Gmail</label>
+              <label className="block text-xs font-semibold text-slate-200">Parent Gmail</label>
               <input
                 type="email"
                 value={parentEmail}
                 onChange={(e) => setParentEmail(e.target.value)}
                 placeholder="parent@gmail.com"
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Parent Phone</label>
+              <label className="block text-xs font-semibold text-slate-200">Parent Phone</label>
               <input
                 type="text"
                 value={parentPhone}
                 onChange={(e) => setParentPhone(e.target.value)}
                 placeholder="+91 98450 00000"
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
           </div>
           <button
             type="submit"
-            className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-5 py-2 text-xs font-semibold text-white hover:bg-slate-800"
+            className="inline-flex items-center gap-2 rounded-lg bg-[#7c5cff] px-5 py-2 text-xs font-semibold text-white hover:bg-[#6c49f5]"
           >
             <Plus className="h-4 w-4" />
             Save Student & Create Storage Vault
@@ -252,11 +252,11 @@ export function StudentsVaultManager({
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search student by name or roll no..."
-              className="w-full rounded-lg border border-slate-200 bg-white py-2 pl-9 pr-3 text-sm"
+              className="w-full rounded-lg border border-white/15 bg-[#0c0b1d] py-2 pl-9 pr-3 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
             />
           </div>
 
-          <div className="divide-y divide-slate-200 rounded-xl border border-slate-200 bg-white">
+          <div className="divide-y divide-white/10 rounded-xl border border-white/10 bg-[#14132b]/90">
             {filtered.map((s) => {
               const presentCount = s.vault.attendance.filter((a) => a.status !== 'absent').length;
               const attRate =
@@ -271,29 +271,29 @@ export function StudentsVaultManager({
                   type="button"
                   onClick={() => setSelectedId(s.profile.id)}
                   className={`flex w-full items-center justify-between gap-3 p-4 text-left transition-colors ${
-                    isSelected ? 'bg-teal-50/60' : 'hover:bg-slate-50'
+                    isSelected ? 'bg-violet-500/15' : 'hover:bg-white/5'
                   }`}
                 >
                   <div className="min-w-0">
-                    <div className="flex items-center gap-2 text-xs text-slate-500">
-                      <span className="font-mono font-semibold text-teal-700">
+                    <div className="flex items-center gap-2 text-xs text-slate-400">
+                      <span className="font-mono font-semibold text-violet-300">
                         {s.profile.rollNumber}
                       </span>
                       <span aria-hidden="true">·</span>
                       <span>{s.profile.className}</span>
                     </div>
-                    <p className="mt-0.5 truncate text-sm font-bold text-slate-900">
+                    <p className="mt-0.5 truncate text-sm font-bold text-white">
                       {s.profile.name}
                     </p>
-                    <p className="mt-0.5 truncate font-mono text-[11px] text-slate-500">
+                    <p className="mt-0.5 truncate font-mono text-[11px] text-slate-400">
                       {s.vault.storagePath}
                     </p>
                   </div>
                   <div className="text-right shrink-0">
-                    <span className="block font-mono text-xs font-bold tabular-nums text-slate-900">
+                    <span className="block font-mono text-xs font-bold tabular-nums text-white">
                       {attRate}% Att.
                     </span>
-                    <span className="block text-[11px] text-slate-500">
+                    <span className="block text-[11px] text-slate-400">
                       {s.vault.remarks.length} remarks
                     </span>
                   </div>
@@ -305,29 +305,29 @@ export function StudentsVaultManager({
 
         {selectedStudent && (
           <div className="space-y-6 lg:col-span-7">
-            <div className="rounded-xl border border-slate-200 bg-white p-6">
-              <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
+            <div className="rounded-xl border border-white/10 bg-[#14132b]/90 p-6">
+              <div className="flex flex-wrap items-start justify-between gap-3 border-b border-white/10 pb-4">
                 <div>
-                  <div className="flex items-center gap-2 text-xs text-teal-700 font-semibold">
+                  <div className="flex items-center gap-2 text-xs font-semibold text-violet-300">
                     <Database className="h-3.5 w-3.5" />
                     <span className="font-mono">{selectedStudent.vault.storagePath}</span>
                   </div>
-                  <h3 className="mt-1 text-lg font-bold text-slate-900">
+                  <h3 className="mt-1 text-lg font-bold text-white">
                     {selectedStudent.profile.name} ({selectedStudent.profile.rollNumber})
                   </h3>
-                  <p className="text-xs text-slate-500">
+                  <p className="text-xs text-slate-400">
                     Parent: {selectedStudent.profile.parentName} · {selectedStudent.profile.parentPhone} · {selectedStudent.profile.parentEmail}
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs text-slate-700">
-                  <FolderOpen className="h-3.5 w-3.5 text-teal-700" />
+                <span className="inline-flex items-center gap-1.5 rounded-md border border-white/10 bg-[#0c0b1d] px-2.5 py-1 font-mono text-xs text-slate-200">
+                  <FolderOpen className="h-3.5 w-3.5 text-violet-300" />
                   Isolated Record
                 </span>
               </div>
 
               <div className="mt-5 grid gap-5 md:grid-cols-2">
-                <form onSubmit={handleQuickRemark} className="space-y-3 rounded-lg border border-slate-200 bg-slate-50/70 p-4">
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700">
+                <form onSubmit={handleQuickRemark} className="space-y-3 rounded-lg border border-white/10 bg-[#0c0b1d] p-4">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200">
                     Store Remark in Student Vault
                   </h4>
                   <div className="grid grid-cols-2 gap-2">
@@ -336,7 +336,7 @@ export function StudentsVaultManager({
                       value={remarkSubject}
                       onChange={(e) => setRemarkSubject(e.target.value)}
                       placeholder="Subject"
-                      className="rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-xs"
+                      className="rounded-md border border-white/15 bg-[#14132b] px-2.5 py-1.5 text-xs text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
                     />
                     <select
                       value={remarkCategory}
@@ -345,7 +345,7 @@ export function StudentsVaultManager({
                           e.target.value as 'academic' | 'behavioral' | 'intervention' | 'commendation'
                         )
                       }
-                      className="rounded-md border border-slate-200 bg-white px-2 py-1.5 text-xs"
+                      className="rounded-md border border-white/15 bg-[#14132b] px-2 py-1.5 text-xs text-white focus:border-violet-400 focus:outline-none"
                     >
                       <option value="academic">Academic</option>
                       <option value="intervention">Intervention</option>
@@ -359,18 +359,18 @@ export function StudentsVaultManager({
                     value={remarkText}
                     onChange={(e) => setRemarkText(e.target.value)}
                     placeholder="Write remark for this student..."
-                    className="w-full rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-xs"
+                    className="w-full rounded-md border border-white/15 bg-[#14132b] px-2.5 py-1.5 text-xs text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
                   />
                   <button
                     type="submit"
-                    className="w-full rounded-md bg-slate-900 py-1.5 text-xs font-semibold text-white hover:bg-slate-800"
+                    className="w-full rounded-md border border-white/15 bg-white/10 py-1.5 text-xs font-semibold text-white hover:bg-white/15"
                   >
                     Save Remark
                   </button>
                 </form>
 
-                <form onSubmit={handleQuickAttendance} className="space-y-3 rounded-lg border border-slate-200 bg-slate-50/70 p-4">
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700">
+                <form onSubmit={handleQuickAttendance} className="space-y-3 rounded-lg border border-white/10 bg-[#0c0b1d] p-4">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200">
                     Store Attendance in Student Vault
                   </h4>
                   <div className="grid grid-cols-2 gap-2">
@@ -378,14 +378,14 @@ export function StudentsVaultManager({
                       type="date"
                       value={attDate}
                       onChange={(e) => setAttDate(e.target.value)}
-                      className="rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-mono"
+                      className="rounded-md border border-white/15 bg-[#14132b] px-2.5 py-1.5 text-xs font-mono text-white focus:border-violet-400 focus:outline-none"
                     />
                     <select
                       value={attStatus}
                       onChange={(e) =>
                         setAttStatus(e.target.value as 'present' | 'absent' | 'late')
                       }
-                      className="rounded-md border border-slate-200 bg-white px-2 py-1.5 text-xs"
+                      className="rounded-md border border-white/15 bg-[#14132b] px-2 py-1.5 text-xs text-white focus:border-violet-400 focus:outline-none"
                     >
                       <option value="present">Present</option>
                       <option value="absent">Absent</option>
@@ -397,11 +397,11 @@ export function StudentsVaultManager({
                     value={attNote}
                     onChange={(e) => setAttNote(e.target.value)}
                     placeholder="Optional note (e.g. fever / permission)"
-                    className="w-full rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-xs"
+                    className="w-full rounded-md border border-white/15 bg-[#14132b] px-2.5 py-1.5 text-xs text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
                   />
                   <button
                     type="submit"
-                    className="w-full rounded-md bg-teal-700 py-1.5 text-xs font-semibold text-white hover:bg-teal-800"
+                    className="w-full rounded-md bg-[#7c5cff] py-1.5 text-xs font-semibold text-white hover:bg-[#6c49f5]"
                   >
                     Save Attendance
                   </button>
@@ -410,37 +410,37 @@ export function StudentsVaultManager({
 
               <div className="mt-6 grid gap-6 md:grid-cols-2">
                 <div>
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">
                     Stored Remarks ({selectedStudent.vault.remarks.length})
                   </h4>
                   <div className="mt-2 space-y-2">
                     {selectedStudent.vault.remarks.slice(0, 4).map((r) => (
-                      <div key={r.id} className="rounded-lg border border-slate-100 bg-slate-50 p-3 text-xs">
-                        <div className="flex items-center justify-between text-slate-500">
-                          <span className="font-semibold text-slate-800">{r.subject} · {r.category}</span>
+                      <div key={r.id} className="rounded-lg border border-white/10 bg-[#0c0b1d] p-3 text-xs">
+                        <div className="flex items-center justify-between text-slate-400">
+                          <span className="font-semibold text-white">{r.subject} · {r.category}</span>
                           <span className="font-mono">{r.date}</span>
                         </div>
-                        <p className="mt-1 text-slate-700">{r.text}</p>
+                        <p className="mt-1 text-slate-300">{r.text}</p>
                       </div>
                     ))}
                   </div>
                 </div>
 
                 <div>
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">
                     Stored Attendance Logs ({selectedStudent.vault.attendance.length})
                   </h4>
                   <div className="mt-2 space-y-1.5">
                     {selectedStudent.vault.attendance.slice(0, 6).map((a) => (
-                      <div key={a.id} className="flex items-center justify-between rounded-lg border border-slate-100 bg-slate-50 px-3 py-2 text-xs">
-                        <span className="font-mono text-slate-800">{a.date}</span>
+                      <div key={a.id} className="flex items-center justify-between rounded-lg border border-white/10 bg-[#0c0b1d] px-3 py-2 text-xs">
+                        <span className="font-mono text-slate-200">{a.date}</span>
                         <span
                           className={`font-semibold uppercase ${
                             a.status === 'present'
-                              ? 'text-emerald-700'
+                              ? 'text-emerald-400'
                               : a.status === 'late'
-                              ? 'text-amber-700'
-                              : 'text-red-700'
+                              ? 'text-amber-300'
+                              : 'text-rose-400'
                           }`}
                         >
                           {a.status}
@@ -615,15 +615,15 @@ export function TeacherDataEntryHub({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4">
+      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
         <div>
-          <h2 className="text-xl font-bold text-slate-900">Teacher Data Entry Hub</h2>
-          <p className="text-sm text-slate-600">
+          <h2 className="text-xl font-bold text-white">Teacher Data Entry Hub</h2>
+          <p className="text-sm text-[#a3a8c3]">
             Enter student marks, bulk daily attendance, notices, assignments, and school events.
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-1 rounded-lg bg-slate-100 p-1">
+        <div className="flex flex-wrap items-center gap-1 rounded-lg border border-white/10 bg-[#0c0b1d] p-1">
           {[
             { id: 'marks', label: 'Marks / Scores' },
             { id: 'attendance', label: 'Bulk Attendance' },
@@ -639,7 +639,9 @@ export function TeacherDataEntryHub({
                 setFeedback('');
               }}
               className={`whitespace-nowrap shrink-0 rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
-                tab === item.id ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600'
+                tab === item.id
+                  ? 'bg-[#7c5cff] text-white shadow-sm'
+                  : 'text-slate-300 hover:text-white'
               }`}
             >
               {item.label}
@@ -649,21 +651,21 @@ export function TeacherDataEntryHub({
       </div>
 
       {feedback && (
-        <div className="rounded-lg border border-teal-200 bg-teal-50 px-4 py-2.5 text-xs font-medium text-teal-900">
+        <div className="rounded-lg border border-violet-400/30 bg-violet-500/15 px-4 py-2.5 text-xs font-medium text-violet-200">
           {feedback}
         </div>
       )}
 
       {tab === 'marks' && (
-        <form onSubmit={submitMarks} className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
-          <h3 className="text-base font-bold text-slate-900">Enter Student Marks</h3>
+        <form onSubmit={submitMarks} className="rounded-xl border border-white/10 bg-[#14132b]/90 p-6 space-y-4">
+          <h3 className="text-base font-bold text-white">Enter Student Marks</h3>
           <div className="grid gap-4 sm:grid-cols-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Student</label>
+              <label className="block text-xs font-semibold text-slate-200">Student</label>
               <select
                 value={markStudentId}
                 onChange={(e) => setMarkStudentId(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               >
                 {students.map((s) => (
                   <option key={s.profile.id} value={s.profile.id}>
@@ -673,61 +675,61 @@ export function TeacherDataEntryHub({
               </select>
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Subject</label>
+              <label className="block text-xs font-semibold text-slate-200">Subject</label>
               <input
                 type="text"
                 required
                 value={markSubject}
                 onChange={(e) => setMarkSubject(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Exam / Assessment</label>
+              <label className="block text-xs font-semibold text-slate-200">Exam / Assessment</label>
               <input
                 type="text"
                 required
                 value={markExam}
                 onChange={(e) => setMarkExam(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Marks Obtained</label>
+              <label className="block text-xs font-semibold text-slate-200">Marks Obtained</label>
               <input
                 type="number"
                 min={0}
                 required
                 value={markScore}
                 onChange={(e) => setMarkScore(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 font-mono text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Maximum Marks</label>
+              <label className="block text-xs font-semibold text-slate-200">Maximum Marks</label>
               <input
                 type="number"
                 min={1}
                 required
                 value={markMax}
                 onChange={(e) => setMarkMax(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 font-mono text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Faculty Note</label>
+              <label className="block text-xs font-semibold text-slate-200">Faculty Note</label>
               <input
                 type="text"
                 value={markNote}
                 onChange={(e) => setMarkNote(e.target.value)}
                 placeholder="Optional feedback"
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
           </div>
           <button
             type="submit"
-            className="rounded-lg bg-teal-700 px-5 py-2 text-xs font-semibold text-white hover:bg-teal-800"
+            className="rounded-lg bg-[#7c5cff] px-5 py-2 text-xs font-semibold text-white hover:bg-[#6c49f5]"
           >
             Save Marks to Student Storage
           </button>
@@ -735,28 +737,28 @@ export function TeacherDataEntryHub({
       )}
 
       {tab === 'attendance' && (
-        <form onSubmit={submitBulkAttendance} className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
+        <form onSubmit={submitBulkAttendance} className="rounded-xl border border-white/10 bg-[#14132b]/90 p-6 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <h3 className="text-base font-bold text-slate-900">
+            <h3 className="text-base font-bold text-white">
               Class Roll Call (Saves to Each Student’s Separate Storage)
             </h3>
             <input
               type="date"
               value={bulkDate}
               onChange={(e) => setBulkDate(e.target.value)}
-              className="rounded-lg border border-slate-200 px-3 py-1.5 font-mono text-sm"
+              className="rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-1.5 font-mono text-sm text-white focus:border-violet-400 focus:outline-none"
             />
           </div>
-          <div className="divide-y divide-slate-100 rounded-lg border border-slate-200">
+          <div className="divide-y divide-white/10 rounded-lg border border-white/10 bg-[#0c0b1d]">
             {students.map((s) => {
               const current = bulkStatuses[s.profile.id] || 'present';
               return (
                 <div key={s.profile.id} className="flex flex-wrap items-center justify-between gap-3 p-3.5">
                   <div>
-                    <span className="font-mono text-xs font-semibold text-teal-700">
+                    <span className="font-mono text-xs font-semibold text-violet-300">
                       {s.profile.rollNumber}
                     </span>{' '}
-                    <span className="text-sm font-semibold text-slate-900">{s.profile.name}</span>
+                    <span className="text-sm font-semibold text-white">{s.profile.name}</span>
                   </div>
                   <div className="flex items-center gap-1.5">
                     {(['present', 'absent', 'late'] as const).map((st) => (
@@ -769,11 +771,11 @@ export function TeacherDataEntryHub({
                         className={`rounded-md px-3 py-1 text-xs font-semibold capitalize transition-colors ${
                           current === st
                             ? st === 'present'
-                              ? 'bg-emerald-700 text-white'
+                              ? 'bg-emerald-600 text-white'
                               : st === 'late'
                               ? 'bg-amber-600 text-white'
-                              : 'bg-red-700 text-white'
-                            : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                              : 'bg-rose-600 text-white'
+                            : 'bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white'
                         }`}
                       >
                         {st}
@@ -786,7 +788,7 @@ export function TeacherDataEntryHub({
           </div>
           <button
             type="submit"
-            className="rounded-lg bg-teal-700 px-5 py-2 text-xs font-semibold text-white hover:bg-teal-800"
+            className="rounded-lg bg-[#7c5cff] px-5 py-2 text-xs font-semibold text-white hover:bg-[#6c49f5]"
           >
             Submit Roll Call for All {students.length} Students
           </button>
@@ -794,15 +796,15 @@ export function TeacherDataEntryHub({
       )}
 
       {tab === 'notice' && (
-        <form onSubmit={submitNotice} className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
-          <h3 className="text-base font-bold text-slate-900">Publish New Notice</h3>
+        <form onSubmit={submitNotice} className="rounded-xl border border-white/10 bg-[#14132b]/90 p-6 space-y-4">
+          <h3 className="text-base font-bold text-white">Publish New Notice</h3>
           <div className="grid gap-4 sm:grid-cols-3">
             <div className="sm:col-span-1">
-              <label className="block text-xs font-semibold text-slate-700">Category</label>
+              <label className="block text-xs font-semibold text-slate-200">Category</label>
               <select
                 value={notCategory}
                 onChange={(e) => setNotCategory(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               >
                 <option value="Academic">Academic</option>
                 <option value="Exam">Exam</option>
@@ -812,11 +814,11 @@ export function TeacherDataEntryHub({
               </select>
             </div>
             <div className="sm:col-span-1">
-              <label className="block text-xs font-semibold text-slate-700">Audience</label>
+              <label className="block text-xs font-semibold text-slate-200">Audience</label>
               <select
                 value={notAudience}
                 onChange={(e) => setNotAudience(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               >
                 <option value="All">All</option>
                 <option value="Parents">Parents</option>
@@ -825,30 +827,30 @@ export function TeacherDataEntryHub({
               </select>
             </div>
             <div className="sm:col-span-1">
-              <label className="block text-xs font-semibold text-slate-700">Notice Title</label>
+              <label className="block text-xs font-semibold text-slate-200">Notice Title</label>
               <input
                 type="text"
                 required
                 value={notTitle}
                 onChange={(e) => setNotTitle(e.target.value)}
                 placeholder="e.g. Winter Remedial Workshop"
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Notice Details</label>
+            <label className="block text-xs font-semibold text-slate-200">Notice Details</label>
             <textarea
               rows={3}
               required
               value={notContent}
               onChange={(e) => setNotContent(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
             />
           </div>
           <button
             type="submit"
-            className="rounded-lg bg-teal-700 px-5 py-2 text-xs font-semibold text-white hover:bg-teal-800"
+            className="rounded-lg bg-[#7c5cff] px-5 py-2 text-xs font-semibold text-white hover:bg-[#6c49f5]"
           >
             Publish Notice
           </button>
@@ -856,63 +858,63 @@ export function TeacherDataEntryHub({
       )}
 
       {tab === 'assignment' && (
-        <form onSubmit={submitAssignment} className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
-          <h3 className="text-base font-bold text-slate-900">Create New Assignment</h3>
+        <form onSubmit={submitAssignment} className="rounded-xl border border-white/10 bg-[#14132b]/90 p-6 space-y-4">
+          <h3 className="text-base font-bold text-white">Create New Assignment</h3>
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Subject</label>
+              <label className="block text-xs font-semibold text-slate-200">Subject</label>
               <input
                 type="text"
                 required
                 value={asgSubject}
                 onChange={(e) => setAsgSubject(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Class</label>
+              <label className="block text-xs font-semibold text-slate-200">Class</label>
               <input
                 type="text"
                 required
                 value={asgClass}
                 onChange={(e) => setAsgClass(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Title</label>
+              <label className="block text-xs font-semibold text-slate-200">Title</label>
               <input
                 type="text"
                 required
                 value={asgTitle}
                 onChange={(e) => setAsgTitle(e.target.value)}
                 placeholder="e.g. Algebra Practice Set 5"
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Due Date</label>
+              <label className="block text-xs font-semibold text-slate-200">Due Date</label>
               <input
                 type="date"
                 required
                 value={asgDue}
                 onChange={(e) => setAsgDue(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 font-mono text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Instructions</label>
+            <label className="block text-xs font-semibold text-slate-200">Instructions</label>
             <textarea
               rows={3}
               value={asgDesc}
               onChange={(e) => setAsgDesc(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
             />
           </div>
           <button
             type="submit"
-            className="rounded-lg bg-teal-700 px-5 py-2 text-xs font-semibold text-white hover:bg-teal-800"
+            className="rounded-lg bg-[#7c5cff] px-5 py-2 text-xs font-semibold text-white hover:bg-[#6c49f5]"
           >
             Post Assignment
           </button>
@@ -920,25 +922,25 @@ export function TeacherDataEntryHub({
       )}
 
       {tab === 'event' && (
-        <form onSubmit={submitEvent} className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
-          <h3 className="text-base font-bold text-slate-900">Add School Event</h3>
+        <form onSubmit={submitEvent} className="rounded-xl border border-white/10 bg-[#14132b]/90 p-6 space-y-4">
+          <h3 className="text-base font-bold text-white">Add School Event</h3>
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Event Title</label>
+              <label className="block text-xs font-semibold text-slate-200">Event Title</label>
               <input
                 type="text"
                 required
                 value={evtTitle}
                 onChange={(e) => setEvtTitle(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Category</label>
+              <label className="block text-xs font-semibold text-slate-200">Category</label>
               <select
                 value={evtCategory}
                 onChange={(e) => setEvtCategory(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               >
                 <option value="Academic">Academic</option>
                 <option value="PTM">PTM</option>
@@ -947,46 +949,46 @@ export function TeacherDataEntryHub({
               </select>
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Date</label>
+              <label className="block text-xs font-semibold text-slate-200">Date</label>
               <input
                 type="date"
                 required
                 value={evtDate}
                 onChange={(e) => setEvtDate(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 font-mono text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700">Time</label>
+              <label className="block text-xs font-semibold text-slate-200">Time</label>
               <input
                 type="text"
                 value={evtTime}
                 onChange={(e) => setEvtTime(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
             <div className="sm:col-span-2">
-              <label className="block text-xs font-semibold text-slate-700">Location</label>
+              <label className="block text-xs font-semibold text-slate-200">Location</label>
               <input
                 type="text"
                 value={evtLocation}
                 onChange={(e) => setEvtLocation(e.target.value)}
-                className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
               />
             </div>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Description</label>
+            <label className="block text-xs font-semibold text-slate-200">Description</label>
             <textarea
               rows={2}
               value={evtDesc}
               onChange={(e) => setEvtDesc(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
             />
           </div>
           <button
             type="submit"
-            className="rounded-lg bg-teal-700 px-5 py-2 text-xs font-semibold text-white hover:bg-teal-800"
+            className="rounded-lg bg-[#7c5cff] px-5 py-2 text-xs font-semibold text-white hover:bg-[#6c49f5]"
           >
             Add Event to Calendar
           </button>
@@ -1056,38 +1058,38 @@ export function TeacherSubstitutionView({
 
   return (
     <div className="space-y-6">
-      <div className="border-b border-slate-200 pb-4">
-        <h2 className="text-xl font-bold text-slate-900">Teacher Substitution Manager</h2>
-        <p className="text-sm text-slate-600">
+      <div className="border-b border-white/10 pb-4">
+        <h2 className="text-xl font-bold text-white">Teacher Substitution Manager</h2>
+        <p className="text-sm text-[#a3a8c3]">
           Assign substitute teachers for absent faculty. Updates appear automatically on the school Timetable.
         </p>
       </div>
 
       {feedback && (
-        <div className="rounded-lg border border-teal-200 bg-teal-50 px-4 py-2.5 text-xs font-medium text-teal-900">
+        <div className="rounded-lg border border-violet-400/30 bg-violet-500/15 px-4 py-2.5 text-xs font-medium text-violet-200">
           {feedback}
         </div>
       )}
 
-      <form onSubmit={handleAssignSub} className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
-        <h3 className="text-base font-bold text-slate-900">Assign Teacher Substitution</h3>
+      <form onSubmit={handleAssignSub} className="rounded-xl border border-white/10 bg-[#14132b]/90 p-6 space-y-4">
+        <h3 className="text-base font-bold text-white">Assign Teacher Substitution</h3>
         <div className="grid gap-4 sm:grid-cols-3">
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Date</label>
+            <label className="block text-xs font-semibold text-slate-200">Date</label>
             <input
               type="date"
               required
               value={date}
               onChange={(e) => setDate(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 font-mono text-sm text-white focus:border-violet-400 focus:outline-none"
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Timetable Day</label>
+            <label className="block text-xs font-semibold text-slate-200">Timetable Day</label>
             <select
               value={day}
               onChange={(e) => setDay(e.target.value as typeof day)}
-              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
             >
               {(['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] as const).map((d) => (
                 <option key={d} value={d}>
@@ -1097,11 +1099,11 @@ export function TeacherSubstitutionView({
             </select>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Period</label>
+            <label className="block text-xs font-semibold text-slate-200">Period</label>
             <select
               value={period}
               onChange={(e) => setPeriod(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
             >
               {[1, 2, 3, 4, 5, 6].map((p) => (
                 <option key={p} value={String(p)}>
@@ -1111,38 +1113,38 @@ export function TeacherSubstitutionView({
             </select>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Time Slot</label>
+            <label className="block text-xs font-semibold text-slate-200">Time Slot</label>
             <input
               type="text"
               value={timeRange}
               onChange={(e) => setTimeRange(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 font-mono text-sm text-white focus:border-violet-400 focus:outline-none"
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Class</label>
+            <label className="block text-xs font-semibold text-slate-200">Class</label>
             <input
               type="text"
               value={className}
               onChange={(e) => setClassName(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Subject / Topic</label>
+            <label className="block text-xs font-semibold text-slate-200">Subject / Topic</label>
             <input
               type="text"
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Absent Teacher</label>
+            <label className="block text-xs font-semibold text-slate-200">Absent Teacher</label>
             <select
               value={absentTeacherId}
               onChange={(e) => setAbsentTeacherId(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
             >
               {teachers.map((t) => (
                 <option key={t.id} value={t.id}>
@@ -1152,11 +1154,11 @@ export function TeacherSubstitutionView({
             </select>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Substitute Teacher</label>
+            <label className="block text-xs font-semibold text-slate-200">Substitute Teacher</label>
             <select
               value={substituteTeacherId}
               onChange={(e) => setSubstituteTeacherId(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white focus:border-violet-400 focus:outline-none"
             >
               {teachers.map((t) => (
                 <option key={t.id} value={t.id}>
@@ -1166,36 +1168,36 @@ export function TeacherSubstitutionView({
             </select>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700">Handover Notes</label>
+            <label className="block text-xs font-semibold text-slate-200">Handover Notes</label>
             <input
               type="text"
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Topic / worksheet instructions"
-              className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm"
+              className="mt-1 w-full rounded-lg border border-white/15 bg-[#0c0b1d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none"
             />
           </div>
         </div>
         <button
           type="submit"
-          className="inline-flex items-center gap-2 rounded-lg bg-teal-700 px-5 py-2 text-xs font-semibold text-white hover:bg-teal-800"
+          className="inline-flex items-center gap-2 rounded-lg bg-[#7c5cff] px-5 py-2 text-xs font-semibold text-white hover:bg-[#6c49f5]"
         >
           <ArrowRightLeft className="h-3.5 w-3.5" />
           Confirm Substitution
         </button>
       </form>
 
-      <div className="divide-y divide-slate-200 rounded-xl border border-slate-200 bg-white">
+      <div className="divide-y divide-white/10 rounded-xl border border-white/10 bg-[#14132b]/90">
         {substitutions.length === 0 ? (
-          <div className="p-8 text-center text-sm text-slate-500">
+          <div className="p-8 text-center text-sm text-slate-400">
             No active substitutions scheduled.
           </div>
         ) : (
           substitutions.map((sub) => (
             <div key={sub.id} className="flex flex-wrap items-center justify-between gap-4 p-5">
               <div>
-                <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
-                  <span className="font-mono font-semibold text-amber-700">{sub.date}</span>
+                <div className="flex flex-wrap items-center gap-2 text-xs text-slate-400">
+                  <span className="font-mono font-semibold text-amber-300">{sub.date}</span>
                   <span aria-hidden="true">·</span>
                   <span>
                     {sub.day} Period {sub.period} ({sub.timeRange})
@@ -1203,15 +1205,15 @@ export function TeacherSubstitutionView({
                   <span aria-hidden="true">·</span>
                   <span>{sub.className}</span>
                 </div>
-                <p className="mt-1 text-sm font-bold text-slate-900">
+                <p className="mt-1 text-sm font-bold text-white">
                   {sub.substituteTeacherName} covering for {sub.absentTeacherName} ({sub.subject})
                 </p>
-                {sub.notes && <p className="mt-0.5 text-xs text-slate-600">{sub.notes}</p>}
+                {sub.notes && <p className="mt-0.5 text-xs text-slate-300">{sub.notes}</p>}
               </div>
               <button
                 type="button"
                 onClick={() => handleRemoveSub(sub.id)}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-600 hover:border-red-200 hover:bg-red-50 hover:text-red-700"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:border-rose-400/40 hover:bg-rose-500/15 hover:text-rose-300"
               >
                 <Trash2 className="h-3.5 w-3.5" />
                 Remove
@@ -1227,28 +1229,28 @@ export function TeacherSubstitutionView({
 export function ParentInboxView({ messages }: { messages: ParentMessage[] }) {
   return (
     <div className="space-y-6">
-      <div className="border-b border-slate-200 pb-4">
-        <h2 className="text-xl font-bold text-slate-900">Parent Messages & Callback Requests</h2>
-        <p className="text-sm text-slate-600">
+      <div className="border-b border-white/10 pb-4">
+        <h2 className="text-xl font-bold text-white">Parent Messages & Callback Requests</h2>
+        <p className="text-sm text-[#a3a8c3]">
           Direct messages submitted by parents from the Faculty Contact Directory.
         </p>
       </div>
       {messages.length === 0 ? (
-        <div className="rounded-xl border border-slate-200 bg-white p-10 text-center text-sm text-slate-500">
+        <div className="rounded-xl border border-white/10 bg-[#14132b]/90 p-10 text-center text-sm text-slate-400">
           No parent inquiries received yet.
         </div>
       ) : (
-        <div className="divide-y divide-slate-200 rounded-xl border border-slate-200 bg-white">
+        <div className="divide-y divide-white/10 rounded-xl border border-white/10 bg-[#14132b]/90">
           {messages.map((m) => (
             <div key={m.id} className="p-5">
-              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
                 <span>
-                  From <strong className="text-slate-900">{m.parentName}</strong> (Student: {m.studentName}) · To {m.teacherName}
+                  From <strong className="text-white">{m.parentName}</strong> (Student: {m.studentName}) · To {m.teacherName}
                 </span>
                 <span className="font-mono">{m.channel} · {m.timestamp.slice(0, 10)}</span>
               </div>
-              <p className="mt-1.5 text-sm font-bold text-slate-900">{m.subject}</p>
-              <p className="mt-1 text-sm text-slate-600">{m.message}</p>
+              <p className="mt-1.5 text-sm font-bold text-white">{m.subject}</p>
+              <p className="mt-1 text-sm text-slate-300">{m.message}</p>
             </div>
           ))}
         </div>
